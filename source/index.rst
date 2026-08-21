@@ -4,7 +4,7 @@ Web security study notes
 .. toctree::
    :numbered:
    :maxdepth: 2
-:caption: Content index:
+   :caption: Content index:
 
    basic/index
    network/index
